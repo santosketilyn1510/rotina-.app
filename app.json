@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "Rotina+",
+    "slug": "rotinamais-firebase",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F3F7F4"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
